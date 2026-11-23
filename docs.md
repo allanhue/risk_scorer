@@ -1,10 +1,10 @@
-# Green Taxonomy Risk Scorer — Product Documentation
+﻿# Green Taxonomy Risk Scorer — Product Documentation
 
 The Green Taxonomy Risk Scorer helps lenders and financial institutions assess whether a loan aligns with Kenya’s Green Finance Taxonomy and how exposed it is to climate-related risk.
 
 It is designed to reduce manual review time, improve explainability, and give teams a fast, consistent way to evaluate lending opportunities through a green lens.
 
-**Current status (Nov 2026):** The product currently uses rules-based scoring for loan assessments.
+The product currently uses rules-based scoring for loan assessments.
 
 
 
