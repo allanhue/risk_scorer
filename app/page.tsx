@@ -69,7 +69,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-4 px-4 py-10 sm:grid-cols-3 sm:px-6">
           <Feature
             title="Sector-aware"
-            body="Classification follows KGFT sector rules for energy, agriculture, transport, and more."
+            body="Classification follows KGFT sector rules for energy, agriculture, transport and more."
           />
           <Feature
             title="Climate-risk adjusted"
